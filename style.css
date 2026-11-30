@@ -3,17 +3,21 @@
 }
 
 :root {
-    --accent: #7c3aed;
-    --accent-dark: #6d28d9;
-    --accent-light: #ede9fe;
-    --ink: #1e293b;
-    --muted: #64748b;
-    --card: #ffffff;
-    --border: #e9e4f5;
+    --red: #b14531;
+    --red-dark: #8f3524;
+    --olive: #6d7150;
+    --olive-dark: #565a3c;
+    --camel: #c49a69;
+    --pill-bg: #ece2cd;
+    --pill-text: #6f5a2d;
+    --ink: #2e2a22;
+    --muted: #776c59;
+    --card: #fcfaf3;
+    --border: #e6dec9;
 }
 
 body {
-    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    background: linear-gradient(135deg, #f6f2e7, #ece5d3);
     color: var(--ink);
     margin: 0;
     min-height: 100vh;
@@ -34,7 +38,7 @@ header {
     align-items: center;
     gap: 16px;
     flex-wrap: wrap;
-    background: rgba(255, 255, 255, 0.78);
+    background: rgba(252, 250, 243, 0.82);
     backdrop-filter: blur(8px);
     border: 1px solid var(--border);
     border-radius: 16px;
@@ -43,7 +47,7 @@ header {
     position: sticky;
     top: 12px;
     z-index: 10;
-    box-shadow: 0 4px 22px rgba(124, 58, 237, 0.08);
+    box-shadow: 0 4px 22px rgba(90, 70, 40, 0.1);
 }
 
 header hgroup {
@@ -51,14 +55,15 @@ header hgroup {
 }
 
 header h1 {
-    color: var(--accent);
+    color: var(--red);
     font-weight: 700;
     margin: 0;
     font-size: 1.6rem;
+    letter-spacing: 0.2px;
 }
 
 header h2 {
-    color: var(--muted);
+    color: var(--olive);
     font-weight: 400;
     margin: 2px 0 0;
     font-size: 0.95rem;
@@ -82,7 +87,7 @@ header a {
 }
 
 header a:hover {
-    color: var(--accent);
+    color: var(--red);
 }
 
 /* ---------- sections as cards ---------- */
@@ -95,16 +100,18 @@ header a:hover {
     border-radius: 16px;
     padding: 28px;
     margin-bottom: 26px;
-    box-shadow: 0 2px 14px rgba(124, 58, 237, 0.05);
+    box-shadow: 0 2px 14px rgba(90, 70, 40, 0.06);
 }
 
 .About h2,
 .Skills h2,
 .Projects h2,
 .Contact h2 {
-    color: var(--accent);
+    color: var(--olive);
     margin: 0 0 18px;
     font-size: 1.4rem;
+    border-left: 4px solid var(--red);
+    padding-left: 12px;
 }
 
 /* ---------- about ---------- */
@@ -122,7 +129,7 @@ header a:hover {
 
 .About figure img {
     border-radius: 14px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 6px 20px rgba(60, 45, 25, 0.18);
 }
 
 .About figcaption {
@@ -146,10 +153,10 @@ header a:hover {
 }
 
 .Skills ul li {
-    background: var(--accent-light);
+    background: var(--pill-bg);
     padding: 8px 16px;
     border-radius: 999px;
-    color: var(--accent-dark);
+    color: var(--pill-text);
     font-size: 0.85rem;
     font-weight: 500;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
@@ -157,11 +164,11 @@ header a:hover {
 
 .Skills ul li:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(124, 58, 237, 0.15);
+    box-shadow: 0 4px 10px rgba(140, 100, 50, 0.2);
 }
 
 .Skills h3 {
-    color: #334155;
+    color: var(--olive-dark);
     margin: 20px 0 10px;
 }
 
@@ -172,6 +179,11 @@ header a:hover {
 
 .Skills ol li {
     margin-bottom: 8px;
+}
+
+.Skills ol li::marker {
+    color: var(--red);
+    font-weight: 700;
 }
 
 /* ---------- projects ---------- */
@@ -193,21 +205,21 @@ header a:hover {
 }
 
 .Projects th {
-    background: var(--accent);
-    color: #fff;
+    background: var(--olive);
+    color: #fbf8ef;
     font-weight: 600;
 }
 
 .Projects tr:nth-child(even) {
-    background: #faf7ff;
+    background: #f7f1e4;
 }
 
 .Projects tr:hover {
-    background: #f3edff;
+    background: #f1e8d6;
 }
 
 .Projects td a {
-    color: var(--accent-dark);
+    color: var(--red-dark);
     text-decoration: none;
     font-weight: 500;
 }
@@ -251,12 +263,12 @@ textarea,
 select {
     width: 100%;
     padding: 11px 14px;
-    border: 1px solid #d6cdf0;
+    border: 1px solid #ddd2b8;
     border-radius: 10px;
     font-family: inherit;
     font-size: 0.95rem;
     color: var(--ink);
-    background: #fff;
+    background: #fffdf7;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -265,8 +277,8 @@ input[type="email"]:focus,
 textarea:focus,
 select:focus {
     outline: none;
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+    border-color: var(--red);
+    box-shadow: 0 0 0 3px rgba(177, 69, 49, 0.15);
 }
 
 textarea {
@@ -277,8 +289,8 @@ textarea {
 .form button {
     padding: 12px;
     border-radius: 10px;
-    background: var(--accent-dark);
-    color: #fff;
+    background: var(--red);
+    color: #fdf6ef;
     border: none;
     cursor: pointer;
     font-size: 0.95rem;
@@ -287,7 +299,7 @@ textarea {
 }
 
 .form button:hover {
-    background: var(--accent);
+    background: var(--red-dark);
 }
 
 .form button:active {
@@ -313,13 +325,13 @@ footer address {
 
 footer a {
     text-decoration: none;
-    color: var(--accent-dark);
+    color: var(--red-dark);
     font-weight: 500;
     transition: color 0.2s ease;
 }
 
 footer a:hover {
-    color: var(--accent);
+    color: var(--olive);
 }
 
 /* ---------- responsive (mobile) ---------- */
